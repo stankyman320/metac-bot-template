@@ -715,7 +715,9 @@ if __name__ == "__main__":
         predictions_per_research_report=5,
         use_research_summary_to_forecast=False,
         publish_reports_to_metaculus=publish_to_metaculus,
-        folder_to_save_reports_to=None,
+        # Each run writes its forecasts to this folder; the workflow then saves
+        # them to the "forecast-log" branch so every forecast can be scored.
+        folder_to_save_reports_to="forecast_reports",
         skip_previously_forecasted_questions=True,
         extra_metadata_in_explanation=True,
         # llms={
